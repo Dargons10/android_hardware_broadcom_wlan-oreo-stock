@@ -6,7 +6,7 @@
 
 #define LOG_TAG  "WifiHAL"
 
-#include <log/log.h>
+#include <utils/Log.h>
 #include "nl80211_copy.h"
 #include "sync.h"
 
